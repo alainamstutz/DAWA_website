@@ -3,8 +3,10 @@
 Source code for the **DAWA** (Digital Antibiotic stewardship and Training for Wahudumu wa Afya) trial website.
 
 - **Sponsor:** Centre for Primary Care and Public Health (Unisanté), University of Lausanne, Switzerland
-- **Partners:** Ifakara Health Institute (IHI), Tanzania; Zanzibar Ministry of Health
+- **Partners:** Ifakara Health Institute (IHI), Tanzania; Zanzibar Ministry of Health; Zanzibar Health Research Institute (ZAHRI)
 - **Funding:** Swiss National Science Foundation (SNSF) — PZ00P3\_216330; Cadot Prize, University of Lausanne
+- **Registry:** [ClinicalTrials.gov NCT07940907](https://clinicaltrials.gov/study/NCT07940907)
+- **Protocol:** Master protocol v1.2 (17 April 2026)
 
 ---
 
@@ -82,13 +84,9 @@ quarto preview sw/
 
 ## PS
 
-1. **ClinicalTrials.gov link:** Once registered, add the registry URL to the right-hand side of the navbar in both `_quarto.yml` files:
-   ```yaml
-   right:
-     - icon: folder
-       text: Registry
-       href: https://clinicaltrials.gov/study/NCTXXXXXXXX
-   ```
+1. **ClinicalTrials.gov:** The trial is registered as [NCT07940907](https://clinicaltrials.gov/study/NCT07940907). The link appears on the home page (study overview table), on the Protocol page, and in the navbar (`Registry` / `Usajili`) of both `_quarto.yml` files. If the registry entry changes (e.g. status or dates), update `index.qmd`, `Protocol.qmd` and `Design.qmd` in both languages. Dates on the site follow the registry estimates.
+
+2. **Team photos:** Team members in `Principal.qmd` are shown as cards with initials. To add a photo, put the image in `en/images/team/` and `sw/images/team/` and replace the initials inside `<div class="team-photo">…</div>` with `<img src="images/team/name.jpg" alt="Name">`.
 
 ---
 

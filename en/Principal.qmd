@@ -67,7 +67,7 @@ with an image, e.g. <img src="images/team/rainer_tan.jpg" alt="Rainer Tan">
 <div class="team-photo">AA</div>
 <div class="team-name">Dr Alain Amstutz</div>
 <div class="team-role">Co-investigator, Trial statistician</div>
-<div class="team-affil">University Hospital Basel, Switzerland; Oslo Centre for Biostatistics and Epidemiology, University of Oslo, Norway</div>
+<div class="team-affil">University Hospital Basel, Switzerland; Oslo Centre for Biostatistics and Epidemiology, University of Oslo, Norway; Electronic Health Records Group, Population Health Sciences, Bristol Medical School, University of Bristol, United Kingdom</div>
 :::
 
 ::: {.team-card}

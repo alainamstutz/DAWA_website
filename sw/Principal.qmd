@@ -67,7 +67,7 @@ with an image, e.g. <img src="images/team/rainer_tan.jpg" alt="Rainer Tan">
 <div class="team-photo">AA</div>
 <div class="team-name">Dr Alain Amstutz</div>
 <div class="team-role">Mtafiti mwenza, Mtakwimu wa jaribio</div>
-<div class="team-affil">Hospitali ya Chuo Kikuu Basel, Uswisi; Kituo cha Takwimu za Kibiolojia na Epidemiolojia cha Oslo, Chuo Kikuu cha Oslo, Norwe</div>
+<div class="team-affil">Hospitali ya Chuo Kikuu Basel, Uswisi; Kituo cha Takwimu za Kibiolojia na Epidemiolojia cha Oslo, Chuo Kikuu cha Oslo, Norwe; Kikundi cha Rekodi za Afya za Kielektroniki, Sayansi ya Afya ya Jamii, Shule ya Tiba ya Bristol, Chuo Kikuu cha Bristol, Uingereza</div>
 :::
 
 ::: {.team-card}
