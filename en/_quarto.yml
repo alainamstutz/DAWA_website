@@ -34,6 +34,9 @@ website:
         menu:
           - text: "Kiswahili"
             href: ../sw/index.html
+      - icon: folder
+        text: Registry
+        href: https://clinicaltrials.gov/study/NCT07940907
       - icon: github
         text: Source
         href: https://github.com/alainamstutz/DAWA_website

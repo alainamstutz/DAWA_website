@@ -34,6 +34,9 @@ website:
         menu:
           - text: "English"
             href: ../en/index.html
+      - icon: folder
+        text: Usajili
+        href: https://clinicaltrials.gov/study/NCT07940907
       - icon: github
         text: Chanzo
         href: https://github.com/alainamstutz/DAWA_website

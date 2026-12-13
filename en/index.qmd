@@ -13,8 +13,8 @@ editor:
 
 **DAWA is a cluster-randomized trial evaluating the effectiveness of a
 digital clinical decision support system, training and mentorship to
-reduce antibiotic prescribing at primary care health facilities on
-Unguja and Pemba islands, Zanzibar, Tanzania.**
+reduce inappropriate antibiotic prescribing at primary healthcare
+facilities in Zanzibar, Tanzania.**
 
 ## Background
 
@@ -31,55 +31,65 @@ embedded in the health facilities' digital infrastructure.
 The DAWA trial tests a comprehensive antibiotic stewardship
 intervention, combining digital clinical decision support integrated
 within the Zanzibar Electronic Medical Record (ZanEMR) system with
-targeted training and monthly peer education meetings, at primary care
-dispensaries on Unguja and Pemba islands, Zanzibar.
+audit and feedback dashboards, training and mentorship, and monthly
+peer education meetings (Antibiotic Stewardship Clubs), at public
+primary care dispensaries on Unguja island, Zanzibar.
 
 ## Study Overview
 
 | | |
 |---|---|
-| **Full title** | A cluster-randomized trial to assess the effectiveness of a digital clinical decision support system, training and mentorship to reduce antibiotic prescribing at primary care health facilities in Tanzania |
-| **Short title** | Digital Antibiotic stewardship and Training for Wahudumu wa Afya (DAWA) |
-| **Setting** | Public dispensaries, Unguja and Pemba islands, Zanzibar, Tanzania |
-| **Design** | Three-arm parallel-group cluster randomized controlled trial |
-| **Sample size** | 5,850 patients (1,950 per arm) |
-| **Estimated first enrolment** | 1 November 2026 |
-| **Registry** | To be registered on ClinicalTrials.gov |
+| **Full title** | A cluster-randomized trial to assess the effectiveness of a digital clinical decision support system, training and mentorship to reduce inappropriate antibiotic prescribing at primary healthcare facilities in Zanzibar, Tanzania |
+| **Short title** | Digital Antibiotic stewardship and Training for Wahudumu wa Afya (DAWA) Project |
+| **Setting** | Public primary care dispensaries, Unguja island, Zanzibar, Tanzania |
+| **Population** | Patients of all ages presenting with an acute infectious illness |
+| **Design** | Three-arm, parallel-group, pragmatic cluster randomized controlled trial (39 health facilities, 13 per arm) |
+| **Primary outcome** | Proportion of encounters with an antibiotic prescribed on the day of presentation (day 0) |
+| **Sample size** | 5,850 patients (1,950 per arm), including 1,560 children under 5 years |
+| **Status** | Not yet recruiting; estimated study start January 2027 |
+| **Registry** | [ClinicalTrials.gov NCT07940907](https://clinicaltrials.gov/study/NCT07940907) |
 | **Sponsor** | Centre for Primary Care and Public Health (Unisanté), University of Lausanne, Switzerland |
 
 ## Primary Objective
 
 To evaluate the effectiveness of two antibiotic stewardship
 interventions, both incorporating clinical decision support integrated
-within an electronic medical record system, and one with an additional
-monthly peer education component, to reduce antibiotic prescribing for
-acute infections at primary care health facilities on Unguja and Pemba islands, Zanzibar, Tanzania.
+into an electronic medical record system and one with an additional
+mentorship/training intervention, to reduce antibiotic prescribing for
+acute infectious illness in patients of all ages, compared to usual care
+at primary healthcare facilities in Zanzibar, Tanzania.
 
 ## Study Arms
 
-- **Arm 1 (Multifaceted Intervention):** ZanEMR-AS (digital clinical
-  decision support integrated within ZanEMR) with initial group
-  training, supported mentorship visits, and monthly Antibiotic
-  Stewardship Club meetings.
+- **Arm 1 (Multifaceted Antibiotic Stewardship Intervention):**
+  ZanEMR-AS (digital clinical decision support integrated within ZanEMR)
+  with initial group training and supported mentorship visits, audit and
+  feedback benchmarking dashboards, and monthly Antibiotic Stewardship
+  Club meetings (months 0–5).
 
-- **Arm 2 (Digital Support Alone):** ZanEMR-AS with initial group
-  training and supported mentorship visits.
+- **Arm 2 (Digital Clinical Decision Support Alone):** ZanEMR-AS with
+  initial group training and supported mentorship visits, and audit and
+  feedback benchmarking dashboards.
 
-- **Arm 3 (Usual Care):** Standard ZanEMR (no antibiotic stewardship
-  features).
+- **Arm 3 (Usual Care):** Routine ZanEMR without antibiotic stewardship
+  decision support features, national guidelines (Zanzibar Standard
+  Treatment Guidelines, IMCI), and routine supervision by district
+  health management teams.
 
 ::: {style="background-color: #e8f5e9; padding: 1rem; border-radius: 8px; margin-top: 2rem;"}
 *The DAWA project is a collaboration between the Centre for Primary Care
 and Public Health (Unisanté), University of Lausanne; the Ifakara Health
-Institute (IHI), Tanzania; and the Zanzibar Ministry of Health. It is
-funded by the Swiss National Science Foundation (SNSF).*
+Institute (IHI), Tanzania; the Zanzibar Ministry of Health; and the
+Zanzibar Health Research Institute (ZAHRI). It is funded by the Swiss
+National Science Foundation (SNSF) and the Cadot Prize of the University
+of Lausanne.*
 :::
 
 ---
 
 ## Study Location
 
-The DAWA trial takes place at public dispensaries on **Unguja and Pemba islands, Zanzibar**, an archipelago off the east coast of Tanzania.
+The DAWA trial takes place at public dispensaries on **Unguja island, Zanzibar**, an archipelago off the east coast of Tanzania. The follow-on DAWA III evaluation extends to health facilities on both Unguja and Pemba islands.
 
 <div style="height:6px;background:linear-gradient(to right,#00AEEF 33.3%,#000000 33.3%,#000000 66.6%,#009A44 66.6%);border-radius:3px;margin:1rem 0 1.5rem 0;"></div>
 

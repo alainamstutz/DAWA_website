@@ -9,113 +9,190 @@ editor:
 
 Mradi wa DAWA ni itifaki kuu inayojumuisha masomo kadhaa yanayohusiana
 yaliyoundwa kutathmini uingiliaji kati wa udhibiti wa viuavijasumu katika
-huduma ya msingi Zanzibar, Tanzania.
+huduma ya msingi Zanzibar, Tanzania:
+
+- **DAWA I:** jaribio linalopanga nasibu katika vikundi (utafiti mkuu)
+- **DAWA II:** matokeo ya muda mrefu (uendelevu) ya jaribio hilo hilo
+- **Masomo ya ubora:** uwezekano na ukubalikaji wa uingiliaji kati
+- **Utafiti wa gharama na ufanisi wa gharama**
+- **DAWA III:** uchambuzi wa kabla na baada wa usambazaji mpana wa
+  ZanEMR-AS
 
 ## DAWA I — Jaribio Linalopanga Nasibu katika Vikundi
 
-Utafiti mkuu ni jaribio la kimkakati la nasibu katika vikundi lenye
-mikono mitatu sambamba (RCT) lililoundwa kutathmini ufanisi wa vifurushi
-viwili vya uingiliaji kati vinavyolenga kupunguza uandishi wa viuavijasumu
-katika mazingira ya huduma ya msingi.
+Utafiti mkuu ni jaribio la kipragmatiki linalopanga nasibu katika
+vikundi lenye mikono mitatu sambamba (muundo wa ubora), linalotathmini
+ufanisi wa vifurushi viwili vya uingiliaji kati vinavyolenga kupunguza
+uandishi wa viuavijasumu katika huduma ya msingi. Vituo vya afya ndivyo
+kipimo cha upangaji wa nasibu, kwa kuwa uingiliaji kati unawalenga
+wahudumu wa afya wanaofanya kazi katika vituo hivyo.
 
-**Eneo la Utafiti:** Madispensari ya umma kwenye visiwa vya Unguja na
-Pemba, Zanzibar, Tanzania.
+**Eneo la Utafiti:** Madispensari ya umma ya huduma ya msingi kwenye
+kisiwa cha Unguja, Zanzibar, Tanzania. Iwapo vituo vinavyostahili
+havitatosha, ustahiki utapanuliwa kwa vituo vya afya vyenye sifa
+zinazofanana, na kisha kwa vituo vya kisiwa cha Pemba.
 
-**Vigezo vya kujumuishwa (ngazi ya kikundi):**
+**Vigezo vya kujumuishwa (vituo vya afya):**
 
-- Vituo vya huduma ya msingi vya serikali au vilivyoteuliwa na serikali
-  (madispensari) vilivyofunguliwa kwa umma.
+- Vituo vya huduma ya afya ya msingi vya serikali au vilivyoteuliwa na
+  serikali (madispensari) vilivyo wazi kwa umma, vinavyohudumia watoto na
+  watu wazima wenye magonjwa makali.
 - Vituo vya afya vyenye mfumo wa Rekodi ya Matibabu ya Kielektroniki ya
-  Zanzibar (ZanEMR) vilivyowekwa katika vyumba vya mashauriano.
+  Zanzibar (ZanEMR) katika vyumba vya mashauriano.
 
-**Vigezo vya kujumuishwa (ngazi ya mgonjwa — idadi ya msingi ya
-uchambuzi):**
+Vituo vinavyopanga kufungwa kwa zaidi ya wiki 2 wakati wa utafiti
+havijumuishwi. Sampuli ya nasibu ya vituo 39 vinavyostahili
+itajumuishwa.
 
-- Wagonjwa wa umri wote wanaokuja kwa ugonjwa wa kuambukiza wa papo hapo
-  katika miezi 4–6 baada ya kuanzishwa kwa uingiliaji kati.
+**Vigezo vya kujumuishwa (wagonjwa — idadi ya msingi ya uchambuzi):**
+
+- Wagonjwa wa rika zote wanaofika katika kituo kinachoshiriki kwa
+  mashauriano yao ya kwanza ya ugonjwa mkali wa kuambukiza unaodhaniwa
+  (yoyote kati ya yafuatayo kwa chini ya wiki 2: homa, kikohozi, mafua,
+  maumivu ya koo, maumivu ya sikio, usaha sikioni, maumivu wakati wa
+  kukojoa, malalamiko ya sehemu za siri, kuharisha, kutapika, maambukizi
+  ya ngozi).
+
+Mashauriano ya ufuatiliaji, ya magonjwa sugu, ya chanjo na ya watoto
+wenye afya, wagonjwa waliopewa rufaa kutoka kituo kingine, na wagonjwa
+walioandikishwa tayari hawajumuishwi. Wagonjwa wanaandikishwa katika
+miezi 3 hadi 5 baada ya kuanza kwa uingiliaji kati, wakati uingiliaji
+kati umetekelezwa kikamilifu na wahudumu wameuzoea.
 
 **Uingiliaji kati:**
 
 | Mkono | Uingiliaji Kati |
 |-------|----------------|
-| Mkono wa 1 | ZanEMR-AS + mafunzo ya awali ya kikundi + ufuatiliaji unaosaidiwa + mikutano ya kila mwezi ya Klamu ya Udhibiti wa Viuavijasumu |
-| Mkono wa 2 | ZanEMR-AS + mafunzo ya awali ya kikundi + ufuatiliaji unaosaidiwa |
-| Mkono wa 3 (udhibiti) | ZanEMR ya kawaida (huduma ya kawaida) |
+| Mkono wa 1 — Uingiliaji wa njia nyingi wa udhibiti wa viuavijasumu | ZanEMR-AS na mafunzo ya awali ya kikundi na ziara za ufuatiliaji zinazosaidiwa + dashibodi za ukaguzi na mrejesho + mikutano ya kila mwezi ya Klabu ya Udhibiti wa Viuavijasumu (miezi 0–5) |
+| Mkono wa 2 — Msaada wa dijitali wa maamuzi ya kliniki peke yake | ZanEMR-AS na mafunzo ya awali ya kikundi na ziara za ufuatiliaji zinazosaidiwa + dashibodi za ukaguzi na mrejesho |
+| Mkono wa 3 — Huduma ya kawaida (udhibiti) | ZanEMR ya kawaida bila msaada wa maamuzi kwa udhibiti wa viuavijasumu + miongozo ya kitaifa (Miongozo ya Matibabu ya Zanzibar, IMCI) + usimamizi wa kawaida wa timu za usimamizi wa afya za wilaya |
 
-**ZanEMR-AS** inahusu mfumo wa Rekodi ya Matibabu ya Kielektroniki ya
-Zanzibar ulioimarishwa na vipengele vya udhibiti wa viuavijasumu,
-vikiwemo:
-
-- Msaada wa maamuzi ya kliniki (mwongozo wa pop-up mahali pa huduma)
-- Seti za agizo za matibabu zilizochaguliwa awali zinazooana na Miongozo
-  ya Matibabu ya Kawaida ya Zanzibar
-- Arifa za kutofautiana kwa matibabu
-- Uainishaji wa AWaRe wa viuavijasumu (mfumo wa WHO)
-- Dashibodi za ukaguzi na maoni
-
-**Klamu ya Udhibiti wa Viuavijasumu:** Mikutano ya kila mwezi ya elimu
-ya rika katika vituo vya afya katika Mkono wa 1, ambapo wahudumu wa
-afya hujadili uandishi wa busara wa viuavijasumu na kupitia mifumo ya
-uandishi wa ndani.
+Tazama [Uingiliaji Kati](Intervention.qmd) kwa maelezo zaidi.
 
 ## Matokeo ya Msingi
 
-Uwiano wa mashauriano yenye viuavijasumu vilivyoandikwa, ukipimwa katika
-miezi 4–6 baada ya kuanzishwa kwa uingiliaji kati.
+Uwiano wa mashauriano ambayo kiuavijasumu kiliandikwa siku ya kufika
+(siku 0), miongoni mwa wagonjwa walioandikishwa katika miezi 3 hadi 5
+baada ya kuanza kwa uingiliaji kati.
 
-## Matokeo Muhimu ya Sekondari
+## Matokeo ya Sekondari
 
-- Uwiano wa wagonjwa wenye hali mbaya zaidi ya kliniki siku ya 7 (matokeo
-  ya madhara)
-- Uwiano wa wagonjwa wenye matokeo mabaya ya kliniki (kulazwa hospitalini
-  au kifo) ifikapo siku ya 7
-- Uwiano wa mashauriano yenye viuavijasumu sahihi vilivyoandikwa
-- Uwiano wa viuavijasumu vilivyoainishwa kama "Access" kulingana na WHO AWaRe
-- Matumizi ya dawa za ziada zilizoripotiwa na mgonjwa ifikapo siku ya 7
+**Matokeo ya madhara:**
+
+- Uwiano wa wagonjwa wanaoripoti hali mbaya zaidi siku ya 7
+- Matokeo mabaya makubwa ifikapo siku ya 7 (kulazwa hospitalini bila
+  rufaa, au kifo)
+- Mashauriano ya ufuatiliaji yasiyopangwa ifikapo siku ya 7
+
+**Matokeo ya udhibiti wa viuavijasumu:**
+
+- Matumizi ya dawa za ziada zisizoandikwa katika mashauriano ya kwanza,
+  ifikapo siku ya 7
+- Uandishi wa viuavijasumu unaoendana na utambuzi siku 0 (kiuavijasumu
+  kinaandikwa pale utambuzi unapokihitaji, na hakiandikwi pale
+  kisipohitajika)
+- Uwiano wa viuavijasumu vilivyoandikwa ambavyo ni vya kundi la "Access"
+  kulingana na uainishaji wa WHO AWaRe
+
+Matokeo ya siku ya 7 yanakusanywa kwa simu (siku 7–8).
+
+## Uchambuzi wa Vikundi Vidogo
+
+Jaribio lina nguvu ya kitakwimu kwa uchambuzi muhimu wa kikundi kidogo
+cha **watoto chini ya miaka 5**. Uchambuzi wa uchunguzi unajumuisha umri
+wa miaka 5 hadi chini ya 15 dhidi ya miaka 15 na zaidi, jinsia,
+maambukizi ya njia ya hewa dhidi ya maambukizi mengine, na kiwango cha
+mahudhurio ya kituo.
 
 ## Ukubwa wa Sampuli
 
-Wagonjwa 1,950 kwa kila mkono (jumla 5,850).
+Vituo 13 vya afya na wagonjwa 150 kwa kila kituo katika kila mkono:
+wagonjwa 1,950 kwa kila mkono na **jumla ya wagonjwa 5,850** (wakiwemo
+takriban watoto 1,560 chini ya miaka 5) katika vituo 39.
 
-## Upangaji wa Nasibu
+Hesabu inachukulia uwiano wa msingi wa uandishi wa viuavijasumu wa 75%,
+upunguzaji wa chini kabisa wa asilimia 25 katika kila ulinganisho wa
+uingiliaji kati dhidi ya udhibiti, mgawo wa uhusiano ndani ya kikundi wa
+0.2, mgawo wa tofauti wa ukubwa wa vikundi wa 0.1, alpha ya 5% na nguvu
+ya 80%. Idadi ya wagonjwa kwa kila kikundi iliongezwa hadi 150 ili kutoa
+nguvu kwa kikundi cha watoto chini ya miaka 5 na kuruhusu hadi 30% ya
+wagonjwa kupotea kwenye ufuatiliaji wa siku ya 7. Hesabu za ukubwa wa
+sampuli zinapatikana
+[mtandaoni](https://rpubs.com/AlainAmstutz/dawa){target="_blank"}.
 
-Upangaji wa nasibu utafanywa katika ngazi ya kituo cha afya (ngazi ya
-kikundi) kwa uwiano wa 1:1:1, ukipangwa kwa uwiano wa msingi wa uandishi
-wa viuavijasumu na kiwango cha mahudhurio ya kituo cha afya.
+## Upangaji wa Nasibu na Kufunika
 
-## Kufunika
+Vituo vya afya vinapangwa kwa nasibu kwa uwiano wa 1:1:1 na mtakwimu
+huru kwa kutumia upangaji wa nasibu uliodhibitiwa kwa vigezo, ukisawazisha
+uwiano wa msingi wa uandishi wa viuavijasumu na kiwango cha mahudhurio.
 
-Wasaidizi wa utafiti wanaandikisha wagonjwa na kutathmini matokeo ya siku
-ya 7 watafunikwa kuhusu mgawanyo. Wagonjwa hawataaarifiwa kuhusu mgawanyo
-wa kituo chao.
+Wahudumu wa afya hawawezi kufunikwa. Wagonjwa, wasaidizi wa utafiti
+wanaoandikisha wagonjwa, na wasaidizi wa utafiti wanaotathmini matokeo
+ya siku ya 7 kwa simu hawajulishwi mgawanyo kadiri inavyowezekana:
+ZanEMR-AS haiwezi kutofautishwa na ZanEMR ya kawaida bila kuingia kama
+mhudumu wa kliniki.
 
-## Muda Unaokadiriwa
+## Uchambuzi wa Kitakwimu
 
-| Hatua | Tarehe |
-|-------|--------|
-| Kukamilika kwa itifaki | 2025–2026 |
-| Idhini za maadili | 2026 |
-| Uandikishaji wa kwanza unaokadiriwa | 1 Novemba 2026 |
+Uchambuzi mkuu una ulinganisho wa jozi mbili, kila mkono wa uingiliaji
+kati dhidi ya huduma ya kawaida, kwa kufuata kanuni ya
+nia-ya-kutibu (intention-to-treat). Matokeo yanachambuliwa kwa modeli ya
+mchanganyiko ya mstari iliyopanuliwa (GLMM) yenye athari ya nasibu kwa
+kituo cha afya na marekebisho ya sampuli ndogo, ikirekebishwa kwa vigezo
+vya upangaji wa nasibu, jinsia na umri. Matokeo yanaripotiwa kama
+uwiano wa odds uliorekebishwa, uwiano wa hatari na tofauti ya hatari
+pamoja na vipindi vya uaminifu vya 95%. Maelezo kamili yatatolewa katika
+mpango wa uchambuzi wa kitakwimu.
+
+## Ratiba
+
+| Awamu | Miezi (tangu kuanza kwa uingiliaji kati) |
+|-------|------------------------------------------|
+| Uandikishaji wa vituo, upangaji wa nasibu na mafunzo ya pamoja ya ZanEMR-AS | Kabla ya mwezi 0 |
+| Utekelezaji wa uingiliaji kati (DAWA I) | Miezi 0–5 |
+| Uandikishaji wa wagonjwa kwa matokeo ya msingi | Miezi 3–5 |
+| Ufuatiliaji wa muda mrefu kwa takwimu za kawaida (DAWA II) | Miezi 6–11 |
+
+| Hatua (makadirio ya ClinicalTrials.gov) | Tarehe |
+|--------|--------|
+| Kuanza kwa utafiti | Januari 2027 |
+| Kukamilika kwa matokeo ya msingi | Julai 2027 |
+| Kukamilika kwa utafiti | Julai 2028 |
+
+## DAWA II — Matokeo ya Muda Mrefu
+
+Baada ya kipindi cha miezi 6 cha uingiliaji kati, ukusanyaji wa takwimu
+unaendelea kwa miezi 6 zaidi (miezi 6–11) kutathmini kama maboresho ya
+uandishi wa viuavijasumu yanadumu. Katika awamu hii mikutano ya Klabu ya
+Udhibiti wa Viuavijasumu na ziara za ufuatiliaji zinazosaidiwa na
+utafiti zinasimama, huku ZanEMR-AS na dashibodi zikiendelea kupatikana
+katika mikono ya 1 na 2. Wasaidizi wa utafiti hawaandikishi wagonjwa:
+matokeo yanatokana na takwimu za kawaida za ZanEMR kwa wagonjwa wote
+wanaofika na ugonjwa mkali.
 
 ## Masomo Yaliyopachikwa
 
-**DAWA II — Matokeo ya Muda Mrefu:** Baada ya kukamilika kwa DAWA I,
-uandishi wa viuavijasumu utatathminiwa katika miezi 6 inayofuata (miezi
-6–12) baada ya shughuli zote za uingiliaji kati kusimama, kutathmini
-uendelevu wa athari.
+**Masomo ya ubora:** Mahojiano ya kina na wahudumu wa afya wa vituo vya
+uingiliaji kati na wadau wa Wizara ya Afya (takriban mahojiano 13–17),
+pamoja na uchunguzi bila ushiriki wa mikutano ya Klabu ya Udhibiti wa
+Viuavijasumu, kutathmini uwezekano na ukubalikaji wa uingiliaji kati na
+vizuizi na vichochezi vya uandishi wa busara wa viuavijasumu.
 
-**Masomo ya Mbinu Mchanganyiko:** Mahojiano ya kina yenye muundo nusu-
-rasmi na majadiliano ya makundi ya makusudi na wahudumu wa afya na
-wadau wa Wizara ya Afya kutathmini ukubaliano na kutambua vizuizi na
-vichochezi vya uandishi wa busara wa viuavijasumu.
+**Utafiti wa gharama na ufanisi wa gharama:** Gharama na ufanisi wa
+gharama wa mikakati miwili ya uingiliaji kati vinalinganishwa na huduma
+ya kawaida, ili kusaidia maamuzi ya upanuzi.
 
-**DAWA III — Uchambuzi wa Mfululizo wa Wakati Uliokatizwa:** Ikiwa
-ZanEMR-AS itaonyesha ahadi katika DAWA I, vipengele vya udhibiti wa
-viuavijasumu vitaenezwa kwa upana zaidi katika madispensari ya Zanzibar.
-Uchambuzi wa mfululizo wa wakati uliokatizwa wenye hatua zilizopigwa
-utatatumika kutathmini mabadiliko katika uandishi wa viuavijasumu katika
-vituo vipya vilivyoathiriwa.
-
-**Utafiti wa gharama na ufanisi wa gharama:** Uchambuzi wa uchumi wa
-uingiliaji kati kutoka kwa mtazamo wa mgonjwa, kituo cha afya, na mfumo
-wa afya ya umma.
+**DAWA III — Tathmini ya Usambazaji kwa Hatua:** Iwapo ZanEMR-AS
+itaonyesha ufanisi katika DAWA I, vipengele vya udhibiti wa viuavijasumu
+vitasambazwa kwa takriban vituo 30–50 vya ziada vya huduma ya msingi
+kwenye visiwa vya Unguja na Pemba ambavyo havikujumuishwa katika
+jaribio. DAWA III itatathmini kama athari inaenea kwa kundi pana na
+tofauti zaidi la vituo katika mazingira halisi — bila klabu za udhibiti
+— kwa kutumia muundo tarajiwa wa kiasi-majaribio wa **utafiti wa matukio
+wa tofauti-katika-tofauti kwa hatua (staggered difference-in-differences,
+DiD)**. Mawimbi yanayofuatana ya usambazaji yanatumika kama majaribio ya
+asili, huku vituo ambavyo bado havijapata uingiliaji kati vikitumika kama
+vidhibiti kwa vituo vilivyoupata hivi karibuni. Matokeo ya msingi ni
+uwiano wa kila mwezi wa uandishi wa viuavijasumu kwa magonjwa makali.
+Iwapo usambazaji utafanyika haraka mno kuruhusu hatua za maana, uchambuzi
+utatumia mbinu ya mfululizo wa wakati uliokatizwa (ITS).

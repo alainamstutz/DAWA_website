@@ -9,102 +9,172 @@ editor:
 
 The DAWA project is a master protocol comprising several interrelated
 studies designed to evaluate antibiotic stewardship interventions in
-primary care in Zanzibar, Tanzania.
+primary care in Zanzibar, Tanzania:
+
+- **DAWA I:** cluster randomized controlled trial (primary study)
+- **DAWA II:** long-term (sustainability) outcomes of the same trial
+- **Qualitative studies:** feasibility and acceptability of the
+  interventions
+- **Cost and cost-effectiveness study**
+- **DAWA III:** before-after analysis of the wider rollout of ZanEMR-AS
 
 ## DAWA I — Cluster Randomized Controlled Trial
 
-The primary study is a pragmatic three-arm parallel-group cluster
-randomized controlled trial (RCT) designed to evaluate the effectiveness
-of two intervention packages aimed at reducing antibiotic prescribing in
-primary care settings.
+The primary study is a pragmatic, three-arm, parallel-group cluster
+randomized controlled trial (superiority design) evaluating the
+effectiveness of two intervention packages aimed at reducing antibiotic
+prescribing in primary care. Health facilities are the unit of
+randomization, as the interventions target healthcare providers working
+in these facilities.
 
-**Study setting:** Public dispensaries on Unguja and Pemba islands,
-Zanzibar, Tanzania.
+**Study setting:** Public primary care dispensaries on Unguja island,
+Zanzibar, Tanzania. If too few eligible facilities are available,
+eligibility will be extended to health centres with a similar profile,
+and then to facilities on Pemba island.
 
-**Cluster-level inclusion criteria:**
+**Health facility inclusion criteria:**
 
-- Government or government-designated primary care health facilities
-  (dispensaries) open to the general public.
+- Government or government-designated primary healthcare facilities
+  (dispensaries) open to the general public, providing care to acutely
+  ill children and adults.
 - Health facilities with the Zanzibar Electronic Medical Record system
-  (ZanEMR) installed in consultation rooms.
+  (ZanEMR) available in consultation rooms.
 
-**Patient-level inclusion criteria (primary analysis population):**
+Facilities planning to close for more than 2 weeks during the study are
+excluded. A random sample of 39 eligible facilities will be included.
 
-- Patients of all ages presenting for an acute infectious illness at
-  months 4–6 after initiation of the interventions.
+**Patient inclusion criteria (primary analysis population):**
+
+- Patients of all ages attending a participating facility for their
+  initial consultation for a presumed acute infectious illness (any of
+  the following for less than 2 weeks: fever, cough, runny nose, sore
+  throat, ear pain, ear discharge, pain urinating, genital complaints,
+  diarrhoea, vomiting, skin infection).
+
+Follow-up, chronic care, vaccination and well-child consultations,
+patients referred from another health facility, and patients already
+enrolled are excluded. Patients are enrolled during months 3 to 5 after
+the start of the interventions, once the interventions are fully
+implemented and providers are familiar with their use.
 
 **Interventions:**
 
 | Arm | Intervention |
 |-----|-------------|
-| Arm 1 | ZanEMR-AS + initial group training + supported mentorship + monthly Antibiotic Stewardship Club meetings |
-| Arm 2 | ZanEMR-AS + initial group training + supported mentorship |
-| Arm 3 (control) | Standard ZanEMR (usual care) |
+| Arm 1 — Multifaceted antibiotic stewardship intervention | ZanEMR-AS with initial group training and supported mentorship visits + audit and feedback benchmarking dashboards + monthly Antibiotic Stewardship Club meetings (months 0–5) |
+| Arm 2 — Digital clinical decision support alone | ZanEMR-AS with initial group training and supported mentorship visits + audit and feedback benchmarking dashboards |
+| Arm 3 — Usual care (control) | Routine ZanEMR without antibiotic stewardship decision support + national guidelines (Zanzibar Standard Treatment Guidelines, IMCI) + routine supervision by district health management teams |
 
-**ZanEMR-AS** refers to the Zanzibar Electronic Medical Record system
-enhanced with antibiotic stewardship features, including:
-
-- Clinical decision support (pop-up guidance at point of care)
-- Pre-selected treatment order sets aligned with Zanzibar Standard
-  Treatment Guidelines
-- Treatment discordance alerts
-- AWaRe classification of antibiotics (WHO framework)
-- Audit and feedback dashboards
-
-**Antibiotic Stewardship Club:** Monthly peer-based education meetings
-at health facilities in Arm 1, where healthcare providers discuss
-rational antibiotic prescribing and review local prescribing patterns.
+See [The Intervention](Intervention.qmd) for details.
 
 ## Primary Outcome
 
-Proportion of encounters with an antibiotic prescribed, assessed at
-months 4–6 after initiation of the interventions.
+Proportion of encounters with an antibiotic prescribed on the day of
+presentation (day 0), among patients enrolled during months 3 to 5
+after the start of the interventions.
 
-## Key Secondary Outcomes
+## Secondary Outcomes
 
-- Proportion of patients with worse clinical status at day 7 (harm
-  outcome)
-- Proportion of patients with severe clinical outcome (hospitalization or
-  death) by day 7
-- Proportion of encounters with an appropriate antibiotic prescribed
-- Proportion of antibiotics classified as "Access" according to WHO AWaRe
-- Patient-reported additional medication use by day 7
+**Harm outcomes:**
+
+- Proportion of patients reporting they are worse at day 7
+- Severe adverse outcome by day 7 (composite of hospitalization without
+  referral, or death)
+- Unplanned follow-up consultation by day 7
+
+**Antibiotic stewardship outcomes:**
+
+- Use of additional medications not prescribed at the initial encounter,
+  by day 7
+- Diagnostic-concordant antibiotic prescribing at day 0 (antibiotic
+  prescribed when indicated by the diagnosis, and not prescribed when not
+  indicated)
+- Proportion of antibiotic prescriptions that are "Access" antibiotics
+  according to the WHO AWaRe classification
+
+Day 7 outcomes are collected by phone call (day 7–8).
+
+## Subgroup Analyses
+
+The trial is powered for a key subgroup analysis in **children under 5
+years of age**. Exploratory subgroup analyses include age 5 to under 15
+vs 15 years and older, sex, respiratory vs other infections, and health
+facility attendance rate.
 
 ## Sample Size
 
-1,950 patients per arm (5,850 total).
+13 health facilities and 150 patients per facility in each arm: 1,950
+patients per arm and **5,850 patients in total** (including about 1,560
+children under 5) across 39 facilities.
 
-## Randomization
+The calculation assumes a baseline antibiotic prescription proportion of
+75%, a minimum absolute reduction of 25 percentage points in each
+intervention vs control comparison, an intraclass correlation
+coefficient of 0.2, a coefficient of variation of cluster size of 0.1,
+5% two-sided alpha and 80% power. The number of patients per cluster was
+increased to 150 to power the under-5 subgroup and to allow for up to
+30% loss to follow-up at day 7. Sample size calculations are available
+[online](https://rpubs.com/AlainAmstutz/dawa){target="_blank"}.
 
-Randomization will be performed at the health facility (cluster) level
-with a 1:1:1 ratio, stratified by baseline antibiotic prescription
-proportion and health facility attendance rate.
+## Randomization and Blinding
 
-## Blinding
+Health facilities are randomized 1:1:1 by an independent statistician
+using covariate-constrained randomization, balancing baseline antibiotic
+prescription proportion and attendance rate.
 
-Research assistants enrolling patients and assessing day-7 outcomes will
-be blinded to allocation. Patients will not be informed of their
-facility's allocation.
+Healthcare providers cannot be blinded. Patients, research assistants
+enrolling patients, and research assistants assessing day 7 outcomes by
+phone remain blinded to allocation as far as possible: ZanEMR-AS cannot
+be distinguished from routine ZanEMR without a clinician login.
 
-## Estimated Timeline
+## Statistical Analysis
 
-| Milestone | Date |
+The primary analysis consists of two pairwise comparisons, each
+intervention arm vs usual care, following the intention-to-treat
+principle. Outcomes are analysed using a generalized linear mixed model
+with a random effect for health facility and a small-sample correction,
+adjusted for the randomization variables, sex and age. Results are
+reported as adjusted odds ratios, risk ratios and risk differences with
+95% confidence intervals. Full details will be given in a statistical
+analysis plan.
+
+## Timeline
+
+| Phase | Months (from start of interventions) |
+|-------|--------------------------------------|
+| Facility enrolment, randomization and centralized ZanEMR-AS training | Before month 0 |
+| Intervention implementation (DAWA I) | Months 0–5 |
+| Patient enrolment for the primary outcome | Months 3–5 |
+| Long-term follow-up with routine data (DAWA II) | Months 6–11 |
+
+| Milestone (ClinicalTrials.gov estimates) | Date |
 |-----------|------|
-| Protocol finalization | 2025–2026 |
-| Ethics approvals | 2026 |
-| Estimated first enrolment | 1 November 2026 |
+| Study start | January 2027 |
+| Primary completion | July 2027 |
+| Study completion | July 2028 |
+
+## DAWA II — Long-term Outcomes
+
+After the 6-month intervention period, data collection continues for 6
+more months (months 6–11) to assess whether improvements in antibiotic
+prescribing are sustained. During this phase the Antibiotic Stewardship
+Club meetings and the study-supported mentorship visits stop, while
+ZanEMR-AS and the dashboards remain available in arms 1 and 2. No
+patients are enrolled by research assistants: outcomes come from routine
+ZanEMR data for all patients attending with an acute illness.
 
 ## Nested Studies
 
-**DAWA II — Long-term Outcome:** Following completion of DAWA I,
-antibiotic prescribing will be assessed over the subsequent 6 months
-(months 6–12) after all active intervention activities have ceased, to
-evaluate sustainability of the effect.
+**Qualitative studies:** In-depth interviews with healthcare providers
+from intervention facilities and stakeholders from the Ministry of
+Health (about 13–17 interviews), and non-participant observations of
+Antibiotic Stewardship Club meetings, to assess the feasibility and
+acceptability of the interventions and the barriers and facilitators of
+rational antibiotic prescribing.
 
-**Mixed-method studies:** Semi-structured in-depth interviews and focus
-group discussions with healthcare providers and Ministry of Health
-stakeholders to assess acceptability and identify barriers and
-facilitators of rational antibiotic prescribing.
+**Cost and cost-effectiveness study:** The costs and cost-effectiveness
+of the two intervention strategies are compared to usual care, to inform
+decisions on scale-up.
 
 **DAWA III — Staggered Rollout Evaluation:** If ZanEMR-AS shows
 effectiveness in DAWA I, the antibiotic stewardship features will be
@@ -119,7 +189,3 @@ as controls for newly treated cohorts. The primary outcome is the monthly
 antibiotic prescribing proportion for acute illness. If rollout occurs too
 rapidly for meaningful staggering, the analysis reverts to an interrupted
 time series (ITS) approach.
-
-**Cost and cost-effectiveness study:** Economic analysis of the
-interventions from patient, health facility, and public health system
-perspectives.

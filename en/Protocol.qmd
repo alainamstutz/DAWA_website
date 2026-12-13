@@ -5,17 +5,58 @@ editor:
     wrap: 72
 ---
 
-The full study protocol will be made available here once approved and
-registered.
+The DAWA project is governed by a master protocol covering the cluster
+randomized trial (DAWA I and II), the qualitative studies, the cost and
+cost-effectiveness study, and the DAWA III before-after analysis. A
+public version of the full protocol will be made available here.
 
-**Protocol version:** v0.1 (draft, October 2025)
+**Current protocol version:** v1.2 (17 April 2026)
 
-**Registry:** To be registered on ClinicalTrials.gov prior to enrolment.
+**Registry:** [ClinicalTrials.gov NCT07940907](https://clinicaltrials.gov/study/NCT07940907){target="_blank"}
+(first posted 17 November 2026)
 
-**Ethics review:** Ethics applications will be submitted to:
+**Sponsor:** Centre for Primary Care and Public Health (Unisanté),
+University of Lausanne, Switzerland
+
+## Version History
+
+| Version | Date | Description of changes |
+|---------|------|------------------------|
+| 1.0 | 18 December 2025 | Initial protocol development |
+| 1.1 | 23 March 2026 | Corrections following Ifakara Health Institute IRB review (further description of usual care; ZanEMR deployment setting) |
+| 1.2 | 9 April 2026 (signed 17 April 2026) | Corrections following ZAHREC review (study duration; procedure in case of no clinical improvement at day 7; adverse events; revision of DAWA II sections; criteria for study site discontinuation) |
+
+## Ethics Review
+
+The protocol is submitted to the following research ethics committees
+and institutional review boards:
 
 - Ifakara Health Institute (IHI) Institutional Review Board, Tanzania
-- Chief Statistician's Office (Ofisi ya Mtakwimu Mkuu), Zanzibar
-  Ministry of Health
+- Office of the Second Vice President of Zanzibar
 - Zanzibar Health Research Institute (ZAHRI), Tanzania
 - Cantonal Ethics Review Board of Vaud, Switzerland
+
+The study is conducted in accordance with the Declaration of Helsinki,
+ICH Good Clinical Practice guidelines, the CIOMS/WHO International
+Ethical Guidelines for Health-related Research Involving Humans, the
+National Guidelines on Ethics for Health Research in Tanzania, and the
+TRUST Global Code of Conduct for Equitable Research Partnerships.
+
+## Consent
+
+- **Health facilities:** consent to implement the interventions and to
+  access routine ZanEMR data is sought from the Zanzibar Ministry of
+  Health, District Medical Officers and health facility in-charges
+  before randomization.
+- **Patients (DAWA I and II):** waiver of informed consent for routine
+  day 0 data; structured oral informed consent, supported by a patient
+  information leaflet, for the day 7 follow-up phone call.
+- **Patients (DAWA III):** waiver of individual consent, as only routine
+  ZanEMR data are used.
+- **Qualitative studies:** individual written informed consent from all
+  participating healthcare providers and stakeholders.
+
+## Data Sharing
+
+A de-identified version of the data will be made available upon request
+through a secure data repository after publication of the main findings.

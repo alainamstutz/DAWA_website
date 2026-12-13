@@ -5,44 +5,155 @@ editor:
     wrap: 72
 ---
 
-The DAWA project brings together researchers and public health experts
-from Switzerland and Tanzania. Team member profiles will be added here.
+The DAWA project brings together researchers, clinicians and public
+health experts from Tanzania and Switzerland.
+
+<!--
+To add a photo: replace the initials inside <div class="team-photo">…</div>
+with an image, e.g. <img src="images/team/rainer_tan.jpg" alt="Rainer Tan">
+(put the file in en/images/team/ and sw/images/team/).
+-->
 
 ---
 
 ## Principal Investigator
 
+::: {.team-grid}
+
 ::: {.team-card}
-**[Name]**
-*[Title]*
-Centre for Primary Care and Public Health (Unisanté), University of
-Lausanne, Switzerland
+<div class="team-photo">RT</div>
+<div class="team-name">Dr Rainer Tan</div>
+<div class="team-role">Principal Investigator</div>
+<div class="team-affil">Centre for Primary Care and Public Health (Unisanté), University of Lausanne, Switzerland</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">HM</div>
+<div class="team-name">Prof Honorati Masanja</div>
+<div class="team-role">Tanzania Principal Investigator</div>
+<div class="team-affil">Ifakara Health Institute (IHI), Tanzania</div>
+:::
+
 :::
 
 ---
 
 ## Co-Investigators and Collaborators
 
+::: {.team-grid}
+
 ::: {.team-card}
-**[Dr Andrew Katende]**
-*[Title]*
-Ifakara Health Institute (IHI), Tanzania
-Unisanté, Lausanne, Switzerland
-University of Lausanne, Switzerland
+<div class="team-photo">GM</div>
+<div class="team-name">Dr Grace Mhalu</div>
+<div class="team-role">Tanzania Co-Principal Investigator</div>
+<div class="team-affil">Ifakara Health Institute (IHI), Tanzania</div>
 :::
 
 ::: {.team-card}
-**[Dr Nina Emery]**
-*[Title]*
-Unisanté, Lausanne, Switzerland
-Ifakara Health Institute (IHI), Tanzania
-University of Lausanne, Switzerland
+<div class="team-photo">NE</div>
+<div class="team-name">Dr Nina Emery</div>
+<div class="team-role">Co-investigator, ZanEMR-AS development lead</div>
+<div class="team-affil">Centre for Primary Care and Public Health (Unisanté), University of Lausanne, Switzerland</div>
 :::
 
 ::: {.team-card}
-**[Name]**
-*[Title]*
-Zanzibar Ministry of Health, Tanzania
+<div class="team-photo">AK</div>
+<div class="team-name">Dr Andrew Katende</div>
+<div class="team-role">Co-investigator, Antibiotic Stewardship Club lead</div>
+<div class="team-affil">Ifakara Health Institute (IHI), Tanzania</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">AA</div>
+<div class="team-name">Dr Alain Amstutz</div>
+<div class="team-role">Co-investigator, Trial statistician</div>
+<div class="team-affil">University Hospital Basel, Switzerland; Oslo Centre for Biostatistics and Epidemiology, University of Oslo, Norway</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">MO</div>
+<div class="team-name">Dr Muhiddin Omar</div>
+<div class="team-role">Local investigator</div>
+<div class="team-affil">Department of Preventive Services & Health Education, Ministry of Health Zanzibar</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">YM</div>
+<div class="team-name">Yahya M Mselem</div>
+<div class="team-role">Local investigator</div>
+<div class="team-affil">Department of Preventive Services & Health Education, Ministry of Health Zanzibar</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">MA</div>
+<div class="team-name">Dr Mayassa Salum Ally</div>
+<div class="team-role">Local investigator</div>
+<div class="team-affil">Director General, Zanzibar Health Research Institute (ZAHRI)</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">BK</div>
+<div class="team-name">Mr Billal Badrudin Khamis</div>
+<div class="team-role">Local investigator</div>
+<div class="team-affil">Acting Director of Research and Publication, Zanzibar Health Research Institute (ZAHRI)</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">FS</div>
+<div class="team-name">Fatma Saleh</div>
+<div class="team-role">Local investigator</div>
+<div class="team-affil">Zanzibar Health Research Institute (ZAHRI)</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">JR</div>
+<div class="team-name">Julien Richard</div>
+<div class="team-role">International communication lead</div>
+<div class="team-affil">Centre for Primary Care and Public Health (Unisanté), University of Lausanne, Switzerland</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">MA</div>
+<div class="team-name">Mohammed Ally</div>
+<div class="team-role">Study advisory committee member</div>
+<div class="team-affil">D-Tree</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">SK</div>
+<div class="team-name">Simon Kühnert</div>
+<div class="team-role">Study advisory committee member</div>
+<div class="team-affil">Health Improvement Project Zanzibar</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">FO</div>
+<div class="team-name">Dr Fatma Abrahman Omar</div>
+<div class="team-role">Community advisor, healthcare worker</div>
+<div class="team-affil">Chukwani Health Center, Zanzibar</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">RM</div>
+<div class="team-name">Dr Robert Moshiro</div>
+<div class="team-role">Local advisor</div>
+<div class="team-affil">Muhimbili National Hospital, Tanzania</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">AM</div>
+<div class="team-name">Dr Alix Miauton</div>
+<div class="team-role">Study advisor, dashboard and mentorship intervention</div>
+<div class="team-affil">Centre for Primary Care and Public Health (Unisanté), University of Lausanne, Switzerland</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">VD</div>
+<div class="team-name">Prof Valérie D'Acremont</div>
+<div class="team-role">Study advisor</div>
+<div class="team-affil">Centre for Primary Care and Public Health (Unisanté), University of Lausanne, Switzerland</div>
+:::
+
 :::
 
 ---
@@ -51,35 +162,86 @@ Zanzibar Ministry of Health, Tanzania
 
 :::: {.columns}
 
-::: {.column width="33%"}
+::: {.column width="25%"}
 **Centre for Primary Care and Public Health (Unisanté)**
 University of Lausanne
-44 Bugnon Road, 1011 Lausanne
+Route de la Corniche 21, 1010 Lausanne
 Switzerland
 *Sponsor and coordinating centre*
 :::
 
-::: {.column width="33%"}
+::: {.column width="25%"}
 **Ifakara Health Institute (IHI)**
 PO Box 78373
 Dar es Salaam, Tanzania
 *Implementation partner*
 :::
 
-::: {.column width="33%"}
+::: {.column width="25%"}
 **Zanzibar Ministry of Health**
 Zanzibar, Tanzania
 *Government partner*
 :::
 
+::: {.column width="25%"}
+**Zanzibar Health Research Institute (ZAHRI)**
+Zanzibar, Tanzania
+*Research partner*
+:::
+
 ::::
 
 <style>
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1.2rem;
+  margin: 1rem 0 2rem 0;
+}
 .team-card {
+  text-align: center;
   border: 1px solid #d0e8d8;
   border-radius: 8px;
-  padding: 1rem 1.2rem;
-  margin-bottom: 1rem;
+  padding: 1.2rem 1rem 1rem 1rem;
   background-color: #f6fbf8;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.team-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+.team-photo {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 0.8rem auto;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #009A44;
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+.team-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.team-name {
+  font-weight: bold;
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+.team-role {
+  font-style: italic;
+  color: #068194;
+  margin-bottom: 0.4rem;
+}
+.team-affil {
+  font-size: 0.85rem;
+  color: #495057;
 }
 </style>

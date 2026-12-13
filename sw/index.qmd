@@ -14,7 +14,7 @@ editor:
 **DAWA ni jaribio la kimkakati linalopanga nasibu katika vikundi,
 linalotathmini ufanisi wa mfumo wa dijitali wa msaada wa maamuzi ya
 kliniki, mafunzo na ufuatiliaji katika kupunguza uandishi wa viuavijasumu
-katika vituo vya huduma ya msingi kwenye visiwa vya Unguja na Pemba, Zanzibar, Tanzania.**
+usio sahihi katika vituo vya huduma ya afya ya msingi Zanzibar, Tanzania.**
 
 ## Usuli
 
@@ -35,20 +35,24 @@ vya afya.
 Mradi wa DAWA unajaribu uingiliaji kati wa kina wa udhibiti wa
 viuavijasumu, ukichanganya msaada wa dijitali wa maamuzi ya kliniki
 uliounganishwa ndani ya mfumo wa Rekodi ya Matibabu ya Kielektroniki ya
-Zanzibar (ZanEMR) na mafunzo maalum na mikutano ya kila mwezi ya elimu
-ya rika, katika madispensari ya umma kwenye visiwa vya Unguja na Pemba, Zanzibar.
+Zanzibar (ZanEMR) na dashibodi za ukaguzi na mrejesho, mafunzo na
+ufuatiliaji, pamoja na mikutano ya kila mwezi ya elimu ya rika (Klabu za
+Udhibiti wa Viuavijasumu), katika madispensari ya umma kwenye kisiwa cha
+Unguja, Zanzibar.
 
 ## Muhtasari wa Utafiti
 
 | | |
 |---|---|
-| **Jina kamili** | Jaribio la kimkakati linalopanga nasibu katika vikundi kutathmini ufanisi wa mfumo wa dijitali wa msaada wa maamuzi ya kliniki, mafunzo na ufuatiliaji kupunguza uandishi wa viuavijasumu katika vituo vya huduma ya msingi Tanzania |
+| **Jina kamili** | Jaribio la kimkakati linalopanga nasibu katika vikundi kutathmini ufanisi wa mfumo wa dijitali wa msaada wa maamuzi ya kliniki, mafunzo na ufuatiliaji kupunguza uandishi wa viuavijasumu usio sahihi katika vituo vya huduma ya afya ya msingi Zanzibar, Tanzania |
 | **Jina fupi** | Udhibiti wa Dijitali wa Viuavijasumu na Mafunzo kwa Wahudumu wa Afya (DAWA) |
-| **Eneo la Utafiti** | Madispensari ya umma, visiwa vya Unguja na Pemba, Zanzibar, Tanzania |
-| **Muundo** | Jaribio linalopanga nasibu katika vikundi lenye mikono mitatu sambamba |
-| **Ukubwa wa sampuli** | Wagonjwa 5,850 (1,950 kwa kila mkono) |
-| **Tarehe ya kwanza ya uandikishaji (inayokadiriwa)** | 1 Novemba 2026 |
-| **Usajili** | Utasajiliwa kwenye ClinicalTrials.gov |
+| **Eneo la Utafiti** | Madispensari ya umma ya huduma ya msingi, kisiwa cha Unguja, Zanzibar, Tanzania |
+| **Walengwa** | Wagonjwa wa rika zote wanaofika na ugonjwa mkali wa kuambukiza |
+| **Muundo** | Jaribio la kipragmatiki linalopanga nasibu katika vikundi lenye mikono mitatu sambamba (vituo 39 vya afya, 13 kwa kila mkono) |
+| **Matokeo makuu** | Uwiano wa mashauriano ambayo kiuavijasumu kiliandikwa siku ya kufika (siku 0) |
+| **Ukubwa wa sampuli** | Wagonjwa 5,850 (1,950 kwa kila mkono), wakiwemo watoto 1,560 chini ya miaka 5 |
+| **Hali** | Bado haijaanza kuandikisha; utafiti unakadiriwa kuanza Januari 2027 |
+| **Usajili** | [ClinicalTrials.gov NCT07940907](https://clinicaltrials.gov/study/NCT07940907) |
 | **Mdhamini** | Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté), Chuo Kikuu cha Lausanne, Uswisi |
 
 ## Lengo Kuu
@@ -56,35 +60,41 @@ ya rika, katika madispensari ya umma kwenye visiwa vya Unguja na Pemba, Zanzibar
 Kutathmini ufanisi wa uingiliaji kati mbili wa udhibiti wa viuavijasumu
 — zote zikiwa na msaada wa maamuzi ya kliniki uliounganishwa ndani ya
 mfumo wa rekodi za matibabu za kielektroniki, na moja ikiwa na
-kipengele cha ziada cha mikutano ya kila mwezi ya elimu ya rika — katika
-kupunguza uandishi wa viuavijasumu kwa magonjwa ya kuambukiza katika
-vituo vya huduma ya msingi kwenye visiwa vya Unguja na Pemba, Zanzibar, Tanzania.
+kipengele cha ziada cha ufuatiliaji/mafunzo — katika kupunguza uandishi
+wa viuavijasumu kwa magonjwa makali ya kuambukiza kwa wagonjwa wa rika
+zote, ikilinganishwa na huduma ya kawaida, katika vituo vya huduma ya
+afya ya msingi Zanzibar, Tanzania.
 
 ## Mikono ya Utafiti
 
-- **Mkono wa 1 (Uingiliaji wa Njia Nyingi):** ZanEMR-AS (msaada wa
-  dijitali wa maamuzi ya kliniki ndani ya ZanEMR) na mafunzo ya awali ya
-  kikundi, ziara za ufuatiliaji zinazosaidiwa, na mikutano ya kila mwezi
-  ya Klamu ya Udhibiti wa Viuavijasumu.
+- **Mkono wa 1 (Uingiliaji wa Njia Nyingi wa Udhibiti wa
+  Viuavijasumu):** ZanEMR-AS (msaada wa dijitali wa maamuzi ya kliniki
+  ndani ya ZanEMR) na mafunzo ya awali ya kikundi na ziara za
+  ufuatiliaji zinazosaidiwa, dashibodi za ukaguzi na mrejesho, na
+  mikutano ya kila mwezi ya Klabu ya Udhibiti wa Viuavijasumu (miezi 0–5).
 
-- **Mkono wa 2 (Msaada wa Dijitali Peke Yake):** ZanEMR-AS na mafunzo
-  ya awali ya kikundi na ziara za ufuatiliaji zinazosaidiwa.
+- **Mkono wa 2 (Msaada wa Dijitali wa Maamuzi ya Kliniki Peke Yake):**
+  ZanEMR-AS na mafunzo ya awali ya kikundi na ziara za ufuatiliaji
+  zinazosaidiwa, pamoja na dashibodi za ukaguzi na mrejesho.
 
-- **Mkono wa 3 (Huduma ya Kawaida):** ZanEMR ya kawaida (bila vipengele
-  vya udhibiti wa viuavijasumu).
+- **Mkono wa 3 (Huduma ya Kawaida):** ZanEMR ya kawaida bila vipengele
+  vya msaada wa maamuzi kwa udhibiti wa viuavijasumu, miongozo ya
+  kitaifa (Miongozo ya Matibabu ya Zanzibar, IMCI), na usimamizi wa
+  kawaida wa timu za usimamizi wa afya za wilaya.
 
 ::: {style="background-color: #e8f5e9; padding: 1rem; border-radius: 8px; margin-top: 2rem;"}
 *Mradi wa DAWA ni ushirikiano kati ya Kituo cha Afya ya Msingi na Afya
 ya Umma (Unisanté), Chuo Kikuu cha Lausanne; Taasisi ya Afya ya Ifakara
-(IHI), Tanzania; na Wizara ya Afya ya Zanzibar. Unafadhiliwa na Mfuko
-wa Kitaifa wa Kisayansi wa Uswisi (SNSF).*
+(IHI), Tanzania; Wizara ya Afya ya Zanzibar; na Taasisi ya Utafiti wa
+Afya Zanzibar (ZAHRI). Unafadhiliwa na Mfuko wa Kitaifa wa Kisayansi wa
+Uswisi (SNSF) na Tuzo ya Cadot ya Chuo Kikuu cha Lausanne.*
 :::
 
 ---
 
 ## Eneo la Utafiti
 
-Jaribio la DAWA linafanyika katika madispensari ya umma kwenye **visiwa vya Unguja na Pemba, Zanzibar**, visiwa vidogo pwani ya mashariki ya Tanzania.
+Jaribio la DAWA linafanyika katika madispensari ya umma kwenye **kisiwa cha Unguja, Zanzibar**, visiwa vidogo pwani ya mashariki ya Tanzania. Tathmini inayofuata ya DAWA III inahusisha pia vituo vya afya kwenye visiwa vyote vya Unguja na Pemba.
 
 <div style="height:6px;background:linear-gradient(to right,#00AEEF 33.3%,#000000 33.3%,#000000 66.6%,#009A44 66.6%);border-radius:3px;margin:1rem 0 1.5rem 0;"></div>
 

@@ -5,107 +5,159 @@ editor:
     wrap: 72
 ---
 
-Uingiliaji kati wa DAWA unategemea kifaa cha vitendo cha WHO cha udhibiti
-wa viuavijasumu katika vituo vya afya vya nchi zenye kipato cha chini na
-cha kati, na miongozo kutoka kwa Jumuiya ya Magonjwa ya Kuambukiza ya
-Amerika (IDSA).
+Uingiliaji kati wa DAWA umetokana na kifaa cha vitendo cha WHO cha
+programu za udhibiti wa viuavijasumu katika vituo vya afya vya nchi zenye
+kipato cha chini na cha kati, na miongozo ya Jumuiya ya Magonjwa ya
+Kuambukiza ya Amerika na Jumuiya ya Epidemiolojia ya Huduma za Afya ya
+Amerika. Unaendana na Mpango Kazi wa Zanzibar dhidi ya Usugu wa Vimelea
+dhidi ya Dawa na Mkakati wa Afya ya Kidijitali wa Zanzibar. Ili
+kuurekebisha kwa mazingira ya ndani, uchambuzi wa hali (SWOT) unafanywa
+pamoja na wahudumu wa huduma ya msingi, maafisa wa afya ya umma na
+wagonjwa, na maelezo ya mwisho yanategemea maoni ya watumiaji na wadau.
+
+| Kipengele | Mkono 1 | Mkono 2 | Mkono 3 (huduma ya kawaida) |
+|-----------|:-------:|:-------:|:---------------------------:|
+| ZanEMR-AS na mafunzo ya awali ya kikundi na ziara za ufuatiliaji zinazosaidiwa | ✓ | ✓ | |
+| Dashibodi za ukaguzi na mrejesho za ulinganisho | ✓ | ✓ | |
+| Klabu ya Udhibiti wa Viuavijasumu (miezi 0–5) | ✓ | | |
+| ZanEMR ya kawaida, miongozo ya kitaifa na usimamizi wa kawaida wa wilaya | | | ✓ |
 
 ## ZanEMR-AS — Msaada wa Dijitali wa Maamuzi ya Kliniki
 
-**ZanEMR** ni mfumo wa Rekodi ya Matibabu ya Kielektroniki ya Zanzibar
-uliotengenezwa na kupelekwa na Wizara ya Afya ya Zanzibar katika
-madispensari ya umma kwenye visiwa vya Unguja na Pemba. **ZanEMR-AS** (ZanEMR —
-Udhibiti wa Viuavijasumu) ni toleo lililobadilishwa la ZanEMR
-lililoimarishwa na vipengele vya udhibiti wa viuavijasumu, linalotumika
-katika mikono ya uingiliaji kati ya 1 na 2.
+**ZanEMR** ni mfumo wa kitaifa wa Rekodi ya Matibabu ya Kielektroniki ya
+Zanzibar kwa vituo vya umma vya huduma ya afya ya msingi, unaosambazwa na
+Wizara ya Afya ya Zanzibar tangu 2025. **ZanEMR-AS** (ZanEMR — Udhibiti
+wa Viuavijasumu) ni ZanEMR yenye vipengele vya ziada vinavyohimiza
+udhibiti wa viuavijasumu, inayotumika katika mikono ya uingiliaji kati
+ya 1 na 2.
 
-ZanEMR-AS ina vipengele vitano vya msingi:
+Wizara ya Afya inatengeneza programu hii, kwa maoni na mwongozo wa timu
+ya utafiti. Vipengele ni zana rahisi za msaada wa maamuzi ya kliniki
+zilizounganishwa katika mtiririko wa kazi wa ZanEMR, zilizoundwa
+kupunguza usumbufu wa kazi, mibofyo isiyo ya lazima, uchovu wa arifa na
+muda wa mashauriano.
 
-### 1. Msaada wa Maamuzi ya Kliniki
+Maudhui ya kliniki yanategemea Miongozo ya Matibabu ya Zanzibar na
+Tanzania, Usimamizi Jumuishi wa Magonjwa ya Watoto wa WHO (IMCI),
+Usimamizi Jumuishi wa Magonjwa ya Vijana na Watu Wazima wa WHO (IMAI),
+Practical Approach to Care Kit (PACK), na kitabu cha viuavijasumu cha
+WHO AWaRe. Utambuzi unaolengwa ni ule unaohusishwa mara nyingi zaidi na
+uandishi wa viuavijasumu katika takwimu za kawaida za ZanEMR. Maudhui
+yanaidhinishwa na kamati ya wataalam ya mapitio, yenye wataalam bingwa
+na matabibu wa kawaida wa Zanzibar, wanaojadili na kupiga kura juu ya
+maswali ya kliniki.
 
-Pop-up inaonekana wakati wa huduma wakati daktari anachagua utambuzi
-fulani, au wakati mchanganyiko maalum wa utambuzi–matibabu unaingizwa.
-Mwongozo unachukua mfumo wa algorithm fupi ya sheria (hatua 2–3) yenye
-visanduku vya kuthibitisha, ikisaidia daktari kuamua kama dawa ya
-viuavijasumu inahitajika na, kama ndiyo, ni ipi.
+Kulingana na maoni ya watumiaji na wataalam, ZanEMR-AS inaweza kuwa na
+vipengele vifuatavyo:
 
-Algorithms zinaendelezwa kutoka kwa Miongozo ya Matibabu ya Kawaida ya
-Zanzibar na Tanzania, Usimamizi Jumuishi wa WHO wa Ugonjwa wa Utotoni
-(IMCI), algorithms za kliniki za WHO IMPACT, na Mkabala wa Vitendo wa
-Kifurushi cha Huduma (PACK). Maudhui ya kliniki yanaidhinishwa kupitia
-mchakato wa Rand/UCLA Appropriateness Method (RAM) na paneli za wataalam
-Zanzibar.
+### 1. Kidokezo cha Utambuzi
 
-### 2. Seti za Agizo la Matibabu Zilizochaguliwa Awali
+Pop-up inaonekana pale utambuzi fulani, au mchanganyiko wa utambuzi na
+matibabu, unapochaguliwa. Inaweza kuwa orodha rahisi ya vigezo yenye
+visanduku vya kuweka alama, algorithm fupi ya sheria, au mwongozo wa
+matibabu yanayofaa zaidi kulingana na vigezo vya kliniki.
 
-Kwa utambuzi unaohusiana mara nyingi na uandishi usio wa lazima au usio
-sahihi wa viuavijasumu, mfumo unawasilisha seti za agizo la matibabu
-zilizochaguliwa awali zinazooana na Miongozo ya Matibabu ya Kawaida ya
-Zanzibar na miongozo ya WHO AWaRe. Muundo huu wa "chaguo chanya la
-msingi" unaweza kusaidia madaktari kufanya maamuzi yanayotegemea ushahidi
-bila kupunguza uhuru wao.
+### 2. Pendekezo la Matibabu
 
-### 3. Arifa za Kutofautiana kwa Matibabu
+Seti za maagizo zilizochaguliwa awali zinapendekeza matibabu yanayofaa,
+hasa kwa kuzingatia Miongozo ya Matibabu ya Zanzibar na miongozo ya WHO
+AWaRe, kwa utambuzi unaosababisha mara nyingi uandishi wa viuavijasumu
+usio wa lazima au usio sahihi.
 
-Wakati daktari anachagua dawa ya viuavijasumu kwa utambuzi ambao
-hauhitajii, arifa ya pop-up inaashiria kutofautiana. Utambuzi wote wa
-ICD-10 umepangwa kwa makundi: (A) dawa ya viuavijasumu inahitajika,
-(B) dawa ya viuavijasumu inaweza kuhitajika, (C) dawa ya viuavijasumu
-haihitajiki, au (D) dawa ya viuavijasumu imepigwa marufuku.
+### 3. Arifa ya Jumla ya Kutoendana kwa Matibabu
 
-### 4. Uainishaji wa AWaRe wa Viuavijasumu
+Kiuavijasumu kinapochaguliwa lakini hakuna utambuzi uliochaguliwa
+unaokihitaji, arifa inaonyesha kwamba kiuavijasumu hakihitajiki. Utambuzi
+wote wa ICD-10 umeunganishwa na moja ya makundi manne: (A) kiuavijasumu
+kinahitajika, (B) kiuavijasumu kinahitajika wakati mwingine, (C)
+kiuavijasumu kinahitajika mara chache, au (D) kiuavijasumu hakihitajiki.
 
-Viuavijasumu vyote katika mfumo vimeainishwa kulingana na
-[mfumo wa WHO AWaRe](https://www.who.int/publications/i/item/2022-aware-classification){target="_blank"}
+### 4. Arifa Maalum ya Kutoendana kwa Matibabu
+
+Kwa utambuzi unaohitaji viuavijasumu katika hali maalum tu, arifa maalum
+inaonekana kiuavijasumu kinapochaguliwa bila utambuzi mwingine
+unaohitaji kiuavijasumu (kundi A au B). Inaweza kuwa arifa rahisi, orodha
+ya vigezo, au algorithm fupi ya kubaini kama mgonjwa anahitaji kweli
+kiuavijasumu.
+
+### 5. Uainishaji wa AWaRe wa Viuavijasumu
+
+Viuavijasumu vyote vimeainishwa kulingana na
+[uainishaji wa WHO AWaRe](https://www.who.int/publications/i/item/2022-aware-classification){target="_blank"}
 (Access, Watch, Reserve, Haipendekezwi):
 
-- Viuavijasumu vya **Reserve** na **Haipendekezwi** vinaonekana kwa **rangi nyekundu**
+- Viuavijasumu vya **Reserve** na **Haipendekezwi** vinaonekana kwa
+  **rangi nyekundu** vinapochaguliwa
 - Viuavijasumu vya **Watch** vinaonekana kwa **rangi ya machungwa**
-- Viuavijasumu vya **Access** vinaonekana kwa **rangi ya kijani**
-
-Ukodishaji wa rangi huu unaimarisha uteuzi sahihi wa dawa ya viuavijasumu
-wakati wa uandishi.
-
-### 5. Dashibodi za Ukaguzi na Maoni
-
-Dashibodi zinalinganisha viwango vya uandishi wa viuavijasumu katika
-vituo vya afya vinavyoshiriki, vikigawanywa kwa makundi ya AWaRe. Hizi
-zinashirikiwa na wahudumu wa afya na mamlaka husika ya afya ya umma
-kusaidia tafakari na uboreshaji wa ngazi ya kituo.
 
 ---
 
-## Klamu ya Udhibiti wa Viuavijasumu
+## Dashibodi za Ukaguzi na Mrejesho za Ulinganisho
 
-**Klamu ya Udhibiti wa Viuavijasumu** ni uingiliaji kati wa elimu ya rika
-wa kila mwezi uliopangwa, unaotekelezwa katika vituo vya Mkono wa 1 peke
-yake.
-
-Kila mwezi, wahudumu wa afya katika kituo hukutana ili:
-
-- Kupitia mifumo ya uandishi wa viuavijasumu ya kituo chao wakitumia
-  dashibodi za ZanEMR-AS
-- Kujadili hali ngumu au zisizo wazi
-- Kutambua vizuizi vya ndani vya uandishi wa busara
-- Kushiriki mikakati ya kuwasiliana na wagonjwa wanaotarajia dawa ya
-  viuavijasumu
-
-Mikutano inadongozwa na rika (si ya nje iliyowekwa), kuunda mazingira ya
-uwajibikaji na usaidizi kwa mabadiliko ya tabia. Vikao hudumu takriban
-saa 1 na vinavyofasiliwa na kiongozi wa kliniki aliyefunzwa katika kila
-kituo.
+Dashibodi zinalinganisha viwango vya uandishi wa viuavijasumu kati ya
+vituo vya afya na wahudumu wa afya: kwa jumla, kwa kundi la AWaRe, na
+kwa dalili za kliniki. Zinashirikiwa na wahudumu wa afya wa vituo
+vinavyoshiriki na maafisa husika wa afya ya umma, zikiwemo Timu za
+Usimamizi wa Afya za Wilaya (DHMT). Zinajadiliwa na matabibu wakati wa
+ziara za ufuatiliaji zinazosaidiwa (mikono 1 na 2) na wakati wa mikutano
+ya Klabu ya Udhibiti wa Viuavijasumu (mkono 1).
 
 ---
 
 ## Mafunzo na Ufuatiliaji
 
-Vituo vyote vilivyopangwa kwa Mkono wa 1 au Mkono wa 2 hupokea:
+Vituo vyote vilivyopangwa kwa mkono wa 1 au mkono wa 2 vinapata:
 
-- **Mafunzo ya awali ya kikundi** kuhusu matumizi ya ZanEMR-AS na
-  kanuni za uandishi wa busara wa viuavijasumu
-- **Ziara za ufuatiliaji zinazosaidiwa** na mshauri wa kliniki wakati
-  wa kipindi cha uingiliaji kati, ukitoa mwongozo wa mtu mmoja mmoja
-  au kikundi kidogo na kushughulikia changamoto za utekelezaji
+- **Mafunzo ya pamoja ya kikundi** mwanzoni mwa uingiliaji kati, kusaidia
+  wahudumu wa afya kuelewa na kutumia vipengele vipya vya ZanEMR-AS
+- **Ziara 1–2 za ufuatiliaji zinazosaidiwa** kwa kila kituo, zinazofanywa
+  pamoja na DHMT wakati wa ziara zao za kawaida za usimamizi, huku timu
+  ya utafiti ikitoa msaada kuhusu ZanEMR-AS na dashibodi za ulinganisho
 
-Vituo vya udhibiti (Mkono wa 3) vinaendelea kutumia ZanEMR ya kawaida na
-msaada wa kawaida kutoka kwa Wizara ya Afya peke yake.
+---
+
+## Klabu ya Udhibiti wa Viuavijasumu
+
+Klabu ya Udhibiti wa Viuavijasumu inatekelezwa katika **mkono wa 1
+pekee** na inajumuisha mikutano ya klabu na mabango ya ahadi.
+
+**Mikutano ya klabu:** mikutano sita ya kila mwezi kwa miezi 6,
+ikiongozwa na wawezeshaji wawili. Wahudumu wawili wa afya kutoka kila
+kituo kinachoshiriki wanaalikwa. Mikutano inajumuisha muda wa majadiliano,
+elimu, chakula na vinywaji, na washiriki wanapata cheti cha udhibiti wa
+viuavijasumu mwishoni. Kila mkutano unajumuisha:
+
+- **Mapitio ya uandishi wa viuavijasumu** wa mwezi uliopita na kwa muda,
+  kwa kutumia dashibodi rahisi ya ulinganisho inayolinganisha vituo kati
+  yao na lengo la WHO la chini ya 30% ya mashauriano yenye kiuavijasumu
+- **Majadiliano ya changamoto na fursa**, ikiwemo hali ambapo kuacha
+  kuandika kiuavijasumu kulikuwa kugumu, na hali ambapo kiuavijasumu
+  kiliachwa kwa mafanikio
+- **Mafunzo maalum ya kliniki:** mafunzo rejea kuhusu dalili maalum na
+  wakati kiuavijasumu kinahitajika au hakihitajiki
+- **Mafunzo ya mawasiliano** juu ya kueleza kwa nini viuavijasumu
+  havihitajiki, pamoja na maigizo kati ya wahudumu wa afya
+
+**Mabango ya ahadi:** wahudumu wa afya wanaoshiriki wanapata Mabango ya
+Ahadi ya Udhibiti wa Viuavijasumu ya kubandika katika vituo vyao,
+yakionyesha dhamira yao kwa udhibiti wa viuavijasumu na kuwasaidia
+kuwajibika kwa wagonjwa.
+
+---
+
+## Huduma ya Kawaida (Mkono wa 3)
+
+Vituo vya udhibiti vinatoa huduma kama kawaida. Wahudumu wa afya
+wanatumia ZanEMR ya kawaida, iliyotekelezwa na Wizara ya Afya bila
+kutegemea utafiti, bila vipengele vyovyote vya udhibiti wa viuavijasumu.
+Uandishi unaongozwa na Miongozo ya Matibabu ya Zanzibar na IMCI, pamoja
+na usimamizi wa kawaida wa DHMT.
+
+---
+
+## Baada ya Kipindi cha Uingiliaji Kati (DAWA II)
+
+Kuanzia mwezi wa 6, mikutano ya Klabu ya Udhibiti wa Viuavijasumu na
+ziara za ufuatiliaji zinazosaidiwa na utafiti zinasimama. Vituo vya
+mikono ya 1 na 2 vinaendelea kutumia ZanEMR-AS na dashibodi za ukaguzi na
+mrejesho, na usimamizi wa kawaida wa DHMT unaendelea katika vituo vyote.

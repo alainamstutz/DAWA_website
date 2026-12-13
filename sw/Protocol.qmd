@@ -5,16 +5,57 @@ editor:
     wrap: 72
 ---
 
-Itifaki kamili ya utafiti itapatikana hapa mara baada ya kuidhinishwa na
-kusajiliwa.
+Mradi wa DAWA unaongozwa na itifaki kuu inayojumuisha jaribio
+linalopanga nasibu katika vikundi (DAWA I na II), masomo ya ubora,
+utafiti wa gharama na ufanisi wa gharama, na uchambuzi wa kabla na baada
+wa DAWA III. Toleo la umma la itifaki kamili litapatikana hapa.
 
-**Toleo la Itifaki:** v0.1 (rasimu, Oktoba 2025)
+**Toleo la sasa la itifaki:** v1.2 (17 Aprili 2026)
 
-**Usajili:** Itasajiliwa kwenye ClinicalTrials.gov kabla ya uandikishaji.
+**Usajili:** [ClinicalTrials.gov NCT07940907](https://clinicaltrials.gov/study/NCT07940907){target="_blank"}
+(ilichapishwa mara ya kwanza 17 Novemba 2026)
 
-**Mapitio ya maadili:** Maombi ya maadili yatawasilishwa kwa:
+**Mdhamini:** Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté), Chuo
+Kikuu cha Lausanne, Uswisi
 
-- Bodi ya Mapitio ya Taasisi ya Ifakara Health Institute (IHI), Tanzania
-- Ofisi ya Mtakwimu Mkuu, Wizara ya Afya ya Zanzibar
-- Taasisi ya Utafiti wa Afya ya Zanzibar (ZAHRI), Tanzania
+## Historia ya Matoleo
+
+| Toleo | Tarehe | Maelezo ya mabadiliko |
+|-------|--------|-----------------------|
+| 1.0 | 18 Desemba 2025 | Uandaaji wa awali wa itifaki |
+| 1.1 | 23 Machi 2026 | Marekebisho baada ya mapitio ya Bodi ya Mapitio ya Taasisi ya Afya ya Ifakara (maelezo zaidi ya huduma ya kawaida; mazingira ya utekelezaji wa ZanEMR) |
+| 1.2 | 9 Aprili 2026 (ilisainiwa 17 Aprili 2026) | Marekebisho baada ya mapitio ya ZAHREC (muda wa utafiti; utaratibu iwapo hakuna nafuu ya kliniki siku ya 7; matukio mabaya; marekebisho ya sehemu za DAWA II; vigezo vya kusitisha vituo vya utafiti) |
+
+## Mapitio ya Maadili
+
+Itifaki inawasilishwa kwa kamati na bodi zifuatazo za maadili ya utafiti:
+
+- Bodi ya Mapitio ya Taasisi ya Afya ya Ifakara (IHI), Tanzania
+- Ofisi ya Makamu wa Pili wa Rais wa Zanzibar
+- Taasisi ya Utafiti wa Afya Zanzibar (ZAHRI), Tanzania
 - Bodi ya Mapitio ya Maadili ya Kantoni ya Vaud, Uswisi
+
+Utafiti unafanywa kwa mujibu wa Azimio la Helsinki, miongozo ya ICH ya
+Mazoea Bora ya Kliniki, Miongozo ya Kimataifa ya Maadili ya CIOMS/WHO
+kwa Utafiti wa Afya Unaohusisha Binadamu, Miongozo ya Kitaifa ya Maadili
+ya Utafiti wa Afya Tanzania, na Kanuni za Maadili za TRUST kwa Ushirikiano
+wa Haki katika Utafiti.
+
+## Ridhaa
+
+- **Vituo vya afya:** ridhaa ya kutekeleza uingiliaji kati na kupata
+  takwimu za kawaida za ZanEMR inaombwa kutoka Wizara ya Afya ya
+  Zanzibar, Waganga Wakuu wa Wilaya na wasimamizi wa vituo vya afya
+  kabla ya upangaji wa nasibu.
+- **Wagonjwa (DAWA I na II):** msamaha wa ridhaa kwa takwimu za kawaida
+  za siku 0; ridhaa ya mdomo iliyopangwa, ikisaidiwa na kipeperushi cha
+  taarifa kwa mgonjwa, kwa simu ya ufuatiliaji ya siku ya 7.
+- **Wagonjwa (DAWA III):** msamaha wa ridhaa ya mtu binafsi, kwa kuwa ni
+  takwimu za kawaida za ZanEMR pekee zinazotumika.
+- **Masomo ya ubora:** ridhaa ya maandishi kutoka kwa kila mhudumu wa
+  afya na mdau anayeshiriki.
+
+## Ushirikishaji wa Takwimu
+
+Toleo la takwimu lisilo na utambulisho litapatikana kwa ombi kupitia
+hifadhi salama ya takwimu baada ya kuchapishwa kwa matokeo makuu.

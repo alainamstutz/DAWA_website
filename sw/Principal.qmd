@@ -5,40 +5,155 @@ editor:
     wrap: 72
 ---
 
-Mradi wa DAWA unaunganisha watafiti na wataalam wa afya ya umma kutoka
-Uswisi na Tanzania. Maelezo ya wanachama wa timu yataongezwa hapa.
+Mradi wa DAWA unaunganisha watafiti, matabibu na wataalam wa afya ya
+umma kutoka Tanzania na Uswisi.
+
+<!--
+To add a photo: replace the initials inside <div class="team-photo">…</div>
+with an image, e.g. <img src="images/team/rainer_tan.jpg" alt="Rainer Tan">
+(put the file in en/images/team/ and sw/images/team/).
+-->
 
 ---
 
 ## Mtafiti Mkuu
 
+::: {.team-grid}
+
 ::: {.team-card}
-**[Jina]**
-*[Cheo]*
-Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté), Chuo Kikuu cha
-Lausanne, Uswisi
+<div class="team-photo">RT</div>
+<div class="team-name">Dr Rainer Tan</div>
+<div class="team-role">Mtafiti Mkuu</div>
+<div class="team-affil">Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté), Chuo Kikuu cha Lausanne, Uswisi</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">HM</div>
+<div class="team-name">Prof Honorati Masanja</div>
+<div class="team-role">Mtafiti Mkuu, Tanzania</div>
+<div class="team-affil">Taasisi ya Afya ya Ifakara (IHI), Tanzania</div>
+:::
+
 :::
 
 ---
 
 ## Watafiti Wenza na Washirika
 
+::: {.team-grid}
+
 ::: {.team-card}
-**[Jina]**
-*[Cheo]*
-[Taasisi]
+<div class="team-photo">GM</div>
+<div class="team-name">Dr Grace Mhalu</div>
+<div class="team-role">Mtafiti Mkuu Mwenza, Tanzania</div>
+<div class="team-affil">Taasisi ya Afya ya Ifakara (IHI), Tanzania</div>
 :::
 
 ::: {.team-card}
-**[Jina]**
-*[Cheo]*
-Taasisi ya Afya ya Ifakara (IHI), Tanzania
+<div class="team-photo">NE</div>
+<div class="team-name">Dr Nina Emery</div>
+<div class="team-role">Mtafiti mwenza, kiongozi wa uundaji wa ZanEMR-AS</div>
+<div class="team-affil">Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté), Chuo Kikuu cha Lausanne, Uswisi</div>
 :::
 
 ::: {.team-card}
-**[Jina]**
-*[Cheo]*
-Wizara ya Afya ya Zanzibar, Tanzania
+<div class="team-photo">AK</div>
+<div class="team-name">Dr Andrew Katende</div>
+<div class="team-role">Mtafiti mwenza, kiongozi wa Klabu ya Udhibiti wa Viuavijasumu</div>
+<div class="team-affil">Taasisi ya Afya ya Ifakara (IHI), Tanzania</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">AA</div>
+<div class="team-name">Dr Alain Amstutz</div>
+<div class="team-role">Mtafiti mwenza, Mtakwimu wa jaribio</div>
+<div class="team-affil">Hospitali ya Chuo Kikuu Basel, Uswisi; Kituo cha Takwimu za Kibiolojia na Epidemiolojia cha Oslo, Chuo Kikuu cha Oslo, Norwe</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">MO</div>
+<div class="team-name">Dr Muhiddin Omar</div>
+<div class="team-role">Mtafiti wa ndani</div>
+<div class="team-affil">Idara ya Huduma za Kinga na Elimu ya Afya, Wizara ya Afya Zanzibar</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">YM</div>
+<div class="team-name">Yahya M Mselem</div>
+<div class="team-role">Mtafiti wa ndani</div>
+<div class="team-affil">Idara ya Huduma za Kinga na Elimu ya Afya, Wizara ya Afya Zanzibar</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">MA</div>
+<div class="team-name">Dr Mayassa Salum Ally</div>
+<div class="team-role">Mtafiti wa ndani</div>
+<div class="team-affil">Mkurugenzi Mkuu, Taasisi ya Utafiti wa Afya Zanzibar (ZAHRI)</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">BK</div>
+<div class="team-name">Mr Billal Badrudin Khamis</div>
+<div class="team-role">Mtafiti wa ndani</div>
+<div class="team-affil">Kaimu Mkurugenzi wa Utafiti na Machapisho, Taasisi ya Utafiti wa Afya Zanzibar (ZAHRI)</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">FS</div>
+<div class="team-name">Fatma Saleh</div>
+<div class="team-role">Mtafiti wa ndani</div>
+<div class="team-affil">Taasisi ya Utafiti wa Afya Zanzibar (ZAHRI)</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">JR</div>
+<div class="team-name">Julien Richard</div>
+<div class="team-role">Kiongozi wa mawasiliano ya kimataifa</div>
+<div class="team-affil">Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté), Chuo Kikuu cha Lausanne, Uswisi</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">MA</div>
+<div class="team-name">Mohammed Ally</div>
+<div class="team-role">Mjumbe wa kamati ya ushauri ya utafiti</div>
+<div class="team-affil">D-Tree</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">SK</div>
+<div class="team-name">Simon Kühnert</div>
+<div class="team-role">Mjumbe wa kamati ya ushauri ya utafiti</div>
+<div class="team-affil">Health Improvement Project Zanzibar</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">FO</div>
+<div class="team-name">Dr Fatma Abrahman Omar</div>
+<div class="team-role">Mshauri wa jamii, mhudumu wa afya</div>
+<div class="team-affil">Kituo cha Afya Chukwani, Zanzibar</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">RM</div>
+<div class="team-name">Dr Robert Moshiro</div>
+<div class="team-role">Mshauri wa ndani</div>
+<div class="team-affil">Hospitali ya Taifa Muhimbili, Tanzania</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">AM</div>
+<div class="team-name">Dr Alix Miauton</div>
+<div class="team-role">Mshauri wa utafiti, dashibodi na ufuatiliaji</div>
+<div class="team-affil">Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté), Chuo Kikuu cha Lausanne, Uswisi</div>
+:::
+
+::: {.team-card}
+<div class="team-photo">VD</div>
+<div class="team-name">Prof Valérie D'Acremont</div>
+<div class="team-role">Mshauri wa utafiti</div>
+<div class="team-affil">Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté), Chuo Kikuu cha Lausanne, Uswisi</div>
+:::
+
 :::
 
 ---
@@ -47,35 +162,86 @@ Wizara ya Afya ya Zanzibar, Tanzania
 
 :::: {.columns}
 
-::: {.column width="33%"}
+::: {.column width="25%"}
 **Kituo cha Afya ya Msingi na Afya ya Umma (Unisanté)**
 Chuo Kikuu cha Lausanne
-Barabara ya Bugnon 44, 1011 Lausanne
+Route de la Corniche 21, 1010 Lausanne
 Uswisi
 *Mdhamini na kituo cha uratibu*
 :::
 
-::: {.column width="33%"}
+::: {.column width="25%"}
 **Taasisi ya Afya ya Ifakara (IHI)**
 S.L.P. 78373
 Dar es Salaam, Tanzania
 *Mshirika wa utekelezaji*
 :::
 
-::: {.column width="33%"}
+::: {.column width="25%"}
 **Wizara ya Afya ya Zanzibar**
 Zanzibar, Tanzania
 *Mshirika wa serikali*
 :::
 
+::: {.column width="25%"}
+**Taasisi ya Utafiti wa Afya Zanzibar (ZAHRI)**
+Zanzibar, Tanzania
+*Mshirika wa utafiti*
+:::
+
 ::::
 
 <style>
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 1.2rem;
+  margin: 1rem 0 2rem 0;
+}
 .team-card {
+  text-align: center;
   border: 1px solid #d0e8d8;
   border-radius: 8px;
-  padding: 1rem 1.2rem;
-  margin-bottom: 1rem;
+  padding: 1.2rem 1rem 1rem 1rem;
   background-color: #f6fbf8;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.team-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+.team-photo {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 0.8rem auto;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #009A44;
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+.team-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.team-name {
+  font-weight: bold;
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+.team-role {
+  font-style: italic;
+  color: #068194;
+  margin-bottom: 0.4rem;
+}
+.team-affil {
+  font-size: 0.85rem;
+  color: #495057;
 }
 </style>

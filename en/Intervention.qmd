@@ -5,101 +5,159 @@ editor:
     wrap: 72
 ---
 
-The DAWA interventions are grounded in the WHO practical toolkit for
-antimicrobial stewardship in low- and middle-income country health
-facilities, and in guidelines from the Infectious Diseases Society of
-America (IDSA).
+The DAWA interventions are inspired by the WHO practical toolkit for
+antimicrobial stewardship programmes in health-care facilities in low-
+and middle-income countries, and by guidelines from the Infectious
+Diseases Society of America and the Society for Healthcare Epidemiology
+of America. They are in line with the Zanzibar Action Plan on
+Antimicrobial Resistance and the Zanzibar Digital Health Strategy. To
+adapt them to the local setting, a situational (SWOT) analysis is
+conducted with primary care providers, public health officials and
+patients, and final details depend on input from end-users and
+stakeholders.
+
+| Component | Arm 1 | Arm 2 | Arm 3 (usual care) |
+|-----------|:-----:|:-----:|:------------------:|
+| ZanEMR-AS with initial group training and supported mentorship visits | ✓ | ✓ | |
+| Audit and feedback benchmarking dashboards | ✓ | ✓ | |
+| Antibiotic Stewardship Club (months 0–5) | ✓ | | |
+| Routine ZanEMR, national guidelines and routine district supervision | | | ✓ |
 
 ## ZanEMR-AS — Digital Clinical Decision Support
 
-**ZanEMR** is the Zanzibar Electronic Medical Record system developed
-and deployed by the Zanzibar Ministry of Health across public
-dispensaries on Unguja and Pemba islands. **ZanEMR-AS** (ZanEMR — Antibiotic
-Stewardship) is a modified version of ZanEMR enhanced with antibiotic
-stewardship features, used in Intervention arms 1 and 2.
+**ZanEMR** is the national Zanzibar Electronic Medical Record system for
+public primary healthcare facilities, deployed by the Zanzibar Ministry
+of Health since 2025. **ZanEMR-AS** (ZanEMR — Antibiotic Stewardship)
+is ZanEMR with additional features that encourage antibiotic
+stewardship, used in intervention arms 1 and 2.
 
-ZanEMR-AS incorporates five core features:
+The Ministry of Health develops the software, with input and guidance
+from the study team. The features are simple clinical decision support
+tools integrated into the ZanEMR workflow, designed to minimize
+workflow disruption, unnecessary clicks, alert fatigue and consultation
+time.
 
-### 1. Clinical Decision Support
-
-A pop-up appears at the point of care when the clinician selects certain
-diagnoses, or when specific diagnosis–treatment combinations are entered.
-The guidance takes the form of a concise rule-based algorithm (2–3 steps)
-with checkboxes, helping the clinician decide whether an antibiotic is
-indicated and, if so, which one.
-
-The algorithms are developed from the Zanzibar and Tanzania Standard
+The clinical content is based on the Zanzibar and Tanzania Standard
 Treatment Guidelines, the WHO Integrated Management of Childhood Illness
-(IMCI), the WHO IMPACT clinical algorithms, and the Practical Approach to
-Care Kit (PACK). Clinical content is validated via a Rand/UCLA
-Appropriateness Method (RAM) process with expert panels in Zanzibar.
+(IMCI), the WHO Integrated Management of Adolescent and Adult Illness
+(IMAI), the Practical Approach to Care Kit (PACK), and the WHO AWaRe
+antibiotic book. The diagnoses targeted are those most often associated
+with antibiotic prescribing in routine ZanEMR data. The content is
+validated by an expert review committee of specialists and general
+clinicians from Zanzibar, who discuss and vote on clinical questions.
 
-### 2. Pre-selected Treatment Order Sets
+Pending input from users and experts, ZanEMR-AS may include the
+following features:
 
-For diagnoses frequently associated with unnecessary or inappropriate
-antibiotic prescribing, the system presents pre-selected treatment order
-sets aligned with the Zanzibar Standard Treatment Guidelines and WHO AWaRe
-guidelines. This "positive default" design nudges clinicians toward
-evidence-based choices without restricting their autonomy.
+### 1. Diagnosis Prompt
 
-### 3. Treatment Discordance Alerts
+A pop-up appears when a certain diagnosis, or diagnosis–treatment
+combination, is selected. It takes the form of a simple set of criteria
+with checkboxes, a short rule-based algorithm, or guidance on the most
+appropriate treatment according to clinical criteria.
 
-When a clinician selects an antibiotic for a diagnosis that does not
-require one, a pop-up alert flags the discordance. All ICD-10 diagnoses
-are categorised as: (A) antibiotic required, (B) antibiotic conditionally
-required, (C) antibiotic not required, or (D) antibiotic contraindicated.
+### 2. Treatment Proposal
 
-### 4. AWaRe Classification of Antibiotics
+Pre-selected order sets propose the appropriate treatment, based mainly
+on the Zanzibar Standard Treatment Guidelines and the WHO AWaRe
+guidelines, for diagnoses that frequently lead to unnecessary or
+inappropriate antibiotic prescriptions.
 
-All antibiotics in the system are classified according to the
-[WHO AWaRe framework](https://www.who.int/publications/i/item/2022-aware-classification){target="_blank"}
+### 3. General Treatment Discordance Alert
+
+When an antibiotic is selected but none of the selected diagnoses
+requires one, an alert indicates that the antibiotic is not required.
+All ICD-10 diagnoses are linked to one of four categories: (A)
+antibiotic required, (B) antibiotic sometimes required, (C) antibiotic
+rarely required, or (D) no antibiotic required.
+
+### 4. Specific Treatment Discordance Alert
+
+For diagnoses that only require antibiotics in specific situations, a
+specific alert appears when an antibiotic is selected and no other
+diagnosis requiring an antibiotic (category A or B) has been selected.
+It can be a simple alert, a set of criteria, or a short algorithm to
+determine whether the patient really needs an antibiotic.
+
+### 5. AWaRe Classification of Antibiotics
+
+All antibiotics are classified according to the
+[WHO AWaRe classification](https://www.who.int/publications/i/item/2022-aware-classification){target="_blank"}
 (Access, Watch, Reserve, Not Recommended):
 
-- **Reserve** and **Not Recommended** antibiotics appear in **red**
+- **Reserve** and **Not Recommended** antibiotics appear in **red** when
+  selected
 - **Watch** antibiotics appear in **orange**
-- **Access** antibiotics appear in **green**
-
-This visual coding reinforces appropriate antibiotic selection at the
-point of prescription.
-
-### 5. Audit and Feedback Dashboards
-
-Dashboards compare antibiotic prescription rates across participating
-health facilities, disaggregated by AWaRe category. These are shared
-with healthcare providers and relevant public health authorities to
-support facility-level reflection and improvement.
 
 ---
 
-## Antibiotic Stewardship Club
+## Audit and Feedback Benchmarking Dashboards
 
-The **Antibiotic Stewardship Club** is a structured monthly peer
-education intervention implemented in Arm 1 facilities only.
-
-Each month, healthcare providers at the facility meet to:
-
-- Review their facility's antibiotic prescribing patterns using the
-  ZanEMR-AS dashboards
-- Discuss difficult or ambiguous cases
-- Identify local barriers to rational prescribing
-- Share strategies for communicating with patients who expect an antibiotic
-
-The meetings are peer-led (not externally imposed), creating an
-accountable and supportive environment for behaviour change. Sessions
-run for approximately 1 hour and are facilitated by a trained clinical
-champion at each facility.
+Dashboards compare antibiotic prescription rates among health facilities
+and healthcare providers: overall, by AWaRe category, and by clinical
+syndrome. They are shared with healthcare providers in participating
+facilities and with relevant public health officials, including the
+District Health Management Teams (DHMTs). They are discussed with
+clinicians during supported mentorship visits (arms 1 and 2) and during
+Antibiotic Stewardship Club meetings (arm 1).
 
 ---
 
 ## Training and Mentorship
 
-All facilities randomised to Arm 1 or Arm 2 receive:
+All facilities randomized to arm 1 or arm 2 receive:
 
-- **Initial group training** on the use of ZanEMR-AS and rational
-  antibiotic prescribing principles
-- **Supported mentorship visits** by a clinical mentor during the
-  intervention period, providing one-to-one or small-group guidance
-  and addressing implementation challenges
+- **Centralized group training** at the start of the intervention, to
+  help healthcare workers understand and use the new ZanEMR-AS features
+- **1–2 supported mentorship visits** per facility, conducted together
+  with the DHMTs during their routine supervision visits, with the study
+  team providing support on ZanEMR-AS and the benchmarking dashboards
 
-Control facilities (Arm 3) continue to use standard ZanEMR with routine
-support from the Ministry of Health only.
+---
+
+## Antibiotic Stewardship Club
+
+The Antibiotic Stewardship Club is implemented in **arm 1 only** and
+consists of club meetings and commitment posters.
+
+**Club meetings:** six monthly meetings over 6 months, led by two
+facilitators. Two healthcare providers from each participating facility
+are invited. The meetings include time for discussion, education, food
+and drinks, and participants receive a certificate in antibiotic
+stewardship at the end. Each meeting includes:
+
+- **Review of antibiotic prescribing** from the previous month and over
+  time, using a simple benchmarking dashboard that compares facilities
+  with each other and with the WHO target of less than 30% of encounters
+  with an antibiotic prescribed
+- **Discussion of challenges and opportunities**, including cases where
+  withholding antibiotics was difficult, and cases where an antibiotic
+  was successfully withheld
+- **Targeted clinical training:** refresher training on specific
+  syndromes and when an antibiotic is or is not indicated
+- **Communication training** on explaining why antibiotics are not
+  needed, with role play between healthcare providers
+
+**Commitment posters:** participating healthcare providers receive
+Antibiotic Stewardship Commitment Posters to put up in their facilities,
+showing their commitment to antibiotic stewardship and helping hold them
+accountable to patients.
+
+---
+
+## Usual Care (Arm 3)
+
+Control facilities provide care as usual. Healthcare providers use
+routine ZanEMR, implemented by the Ministry of Health independently of
+the study, without any antibiotic stewardship features. Prescribing is
+guided by the Zanzibar Standard Treatment Guidelines and IMCI, with
+routine supervision by the DHMTs.
+
+---
+
+## After the Intervention Period (DAWA II)
+
+From month 6 onwards, the Antibiotic Stewardship Club meetings and the
+study-supported mentorship visits stop. Facilities in arms 1 and 2 keep
+access to ZanEMR-AS and the audit and feedback dashboards, and routine
+DHMT supervision continues in all facilities.
